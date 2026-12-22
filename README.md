@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mohammadasim07/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/mohammadasim07/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/mohammadasim07/DSA/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mohammadasim07/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/mohammadasim07/DSA/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/mohammadasim07/DSA/tree/master/0057-insert-interval) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mohammadasim07/DSA/tree/master/0011-container-with-most-water) |
 | [0086-partition-list](https://github.com/mohammadasim07/DSA/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/mohammadasim07/DSA/tree/master/0143-reorder-list) |
 | [0455-assign-cookies](https://github.com/mohammadasim07/DSA/tree/master/0455-assign-cookies) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mohammadasim07/DSA/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mohammadasim07/DSA/tree/master/0045-jump-game-ii) |
 | [0410-split-array-largest-sum](https://github.com/mohammadasim07/DSA/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/mohammadasim07/DSA/tree/master/0435-non-overlapping-intervals) |
