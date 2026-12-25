@@ -13,40 +13,43 @@ class Solution {
         ListNode slow = head;
         ListNode fast = head;
 
-        // Find middle
-        while (fast.next != null && fast.next.next != null) {
-            fast = fast.next.next;
+        while(fast.next != null && fast.next.next != null){
             slow = slow.next;
+            fast = fast.next.next;
         }
 
-        // Reverse second half
+        ListNode nextNode = slow.next;
+        slow.next = null;
+
         ListNode pre = null;
-        ListNode curr = slow.next;
-
-        slow.next = null;  // Separate the two halves
-
-        while (curr != null) {
-            ListNode ne = curr.next;
+        ListNode curr = nextNode;
+        while(curr != null){
+            ListNode next1 = curr.next;
             curr.next = pre;
             pre = curr;
-            curr = ne;
+
+            curr = next1;
         }
+        // while(pre != null){
+            
+        // System.out.println(pre.val + " ");
+        // pre = pre.next; 
+        // }
 
-        // Merge
-        ListNode temp1 = head;
-        ListNode temp2 = pre;
+        fast = head;
+        curr = pre ;
 
-        while (temp2 != null) {
-
-            ListNode currnext = temp1.next;
-            ListNode prenext = temp2.next;
-
-            temp1.next = temp2;
-            temp2.next = currnext;
-
-            temp1 = currnext;
-            temp2 = prenext;
-
+        // System.out.println(fast.val + " " + pre.val + pre.);
+        int i = 0;
+        while(curr != null){
+            ListNode temp1 = fast.next;
+            fast.next = curr;
+            ListNode temp2 = curr.next;
+            curr.next = temp1;
+            fast = temp1;
+            curr = temp2;
+     
+            
         }
     }
 }
