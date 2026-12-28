@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/mohammadasim07/DSA/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/mohammadasim07/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/mohammadasim07/DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/mohammadasim07/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/mohammadasim07/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohammadasim07/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/mohammadasim07/DSA/tree/master/0139-word-break) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/mohammadasim07/DSA/tree/master/0029-divide-two-integers) |
+| [0070-climbing-stairs](https://github.com/mohammadasim07/DSA/tree/master/0070-climbing-stairs) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mohammadasim07/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/mohammadasim07/DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mohammadasim07/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mohammadasim07/DSA/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/mohammadasim07/DSA/tree/master/0139-word-break) |
 ## Brute-Force Search
 |  |
