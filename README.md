@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/mohammadasim07/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/mohammadasim07/DSA/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mohammadasim07/DSA/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/mohammadasim07/DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/mohammadasim07/DSA/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/mohammadasim07/DSA/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/mohammadasim07/DSA/tree/master/0078-subsets) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammadasim07/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/mohammadasim07/DSA/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/mohammadasim07/DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/mohammadasim07/DSA/tree/master/0078-subsets) |
 | [0784-letter-case-permutation](https://github.com/mohammadasim07/DSA/tree/master/0784-letter-case-permutation) |
 ## Bracket Sequences
